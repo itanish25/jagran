@@ -17,5 +17,8 @@
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "swiper": "^11.2.10"
+  },
+  "overrides": {
+    "simple-swizzle": "^0.2.4"
   }
 }
